@@ -1,0 +1,96 @@
+{
+  "school": {
+    "ru": "Государственное учреждение образования «Средняя школа № 62 г. Гомеля»",
+    "be": "Дзяржаўная ўстанова адукацыі «Сярэдняя школа № 62 г. Гомеля»"
+  },
+  "short": {
+    "ru": "Средняя школа № 62",
+    "be": "Сярэдняя школа № 62"
+  },
+  "city": { "ru": "Гомель", "be": "Гомель" },
+  "site": "http://sh62.sovedu.gov.by/",
+  "year": "2026/2027",
+  "period": {
+    "ru": "I полугодие 2026/2027 учебного года",
+    "be": "I паўгоддзе 2026/2027 навучальнага года"
+  },
+  "links": [
+    {
+      "id": "contacts",
+      "group": "school",
+      "url": "http://sh62.sovedu.gov.by/ru/main.aspx?guid=1081",
+      "label": { "ru": "Контакты, режим работы", "be": "Кантакты, рэжым працы" }
+    },
+    {
+      "id": "administration",
+      "group": "school",
+      "url": "http://sh62.sovedu.gov.by/ru/main.aspx?guid=1241",
+      "label": { "ru": "График работы администрации", "be": "Графік працы адміністрацыі" }
+    },
+    {
+      "id": "citizens",
+      "group": "school",
+      "url": "http://sh62.sovedu.gov.by/ru/main.aspx?guid=1171",
+      "label": { "ru": "График приема граждан", "be": "Графік прыёму грамадзян" }
+    },
+    {
+      "id": "spps",
+      "group": "school",
+      "url": "http://sh62.sovedu.gov.by/ru/main.aspx?guid=24701",
+      "label": { "ru": "График работы СППС", "be": "Графік працы СППС" }
+    },
+    {
+      "id": "defectologists",
+      "group": "school",
+      "url": "http://sh62.sovedu.gov.by/ru/main.aspx?guid=24961",
+      "label": { "ru": "График работы учителей-дефектологов", "be": "Графік працы настаўнікаў-дэфектолагаў" }
+    },
+    {
+      "id": "sport-sections",
+      "group": "school",
+      "url": "https://docs.google.com/document/d/1oKTBinPpvkdOgs98EzLH6hGcNKbY4V1F/edit?usp=sharing&ouid=114135069196329300193&rtpof=true&sd=true",
+      "label": { "ru": "График работы спортивных секций", "be": "Графік працы спартыўных секцый" }
+    },
+    {
+      "id": "small-gym",
+      "group": "school",
+      "url": "https://docs.google.com/document/d/18v871oxfI1182rpw-2RhR3BvAb4YI1_J/edit?usp=sharing&ouid=114135069196329300193&rtpof=true&sd=true",
+      "label": { "ru": "График загруженности малого спортивного зала", "be": "Графік загружанасці малой спартыўнай залы" }
+    },
+    {
+      "id": "big-gym",
+      "group": "school",
+      "url": "https://docs.google.com/document/d/1rSaZDD4n0aWSySw2zt5-IOln5Qo06m7i/edit?usp=sharing&ouid=114135069196329300193&rtpof=true&sd=true",
+      "label": { "ru": "График загруженности большого спортивного зала", "be": "Графік загружанасці вялікай спартыўнай залы" }
+    },
+    {
+      "id": "electives",
+      "group": "school",
+      "url": "https://docs.google.com/document/d/1EL3NOTsr6a0HVuuNZtCD45dQP9USMkj4/edit?usp=sharing&ouid=109173144477363309659&rtpof=true&sd=true",
+      "label": { "ru": "Расписание факультативных занятий", "be": "Расклад факультатыўных заняткаў" }
+    },
+    {
+      "id": "interest-clubs",
+      "group": "school",
+      "url": "https://drive.google.com/file/d/1TIOQQWTB1RzIFwh-eg5MebgbIz7AIQVO/view?usp=sharing",
+      "label": { "ru": "Расписание объединений по интересам", "be": "Расклад аб'яднанняў па інтарэсах" }
+    },
+    {
+      "id": "lessons-doc",
+      "group": "teachers",
+      "url": "https://docs.google.com/document/d/1xMWAESOr8smoGfsAmOj-jhBTUecXyYXd/edit?usp=sharing&ouid=114135069196329300193&rtpof=true&sd=true",
+      "label": { "ru": "Расписание учебных занятий", "be": "Расклад навучальных заняткаў" }
+    },
+    {
+      "id": "duty",
+      "group": "teachers",
+      "url": null,
+      "label": { "ru": "График дежурства педагогов", "be": "Графік дзяжурства педагогаў" }
+    }
+  ],
+  "sources": {
+    "bells": "https://docs.google.com/document/d/1WU2dW1TGqfQcxRuC3P7p8L6TPFHklGty/edit",
+    "schedule1_4": "https://docs.google.com/spreadsheets/d/1dYWDn_llg7RFtbXACBBcKT6vhKqQhmU5/edit?rtpof=true&sd=true",
+    "schedule5_11": "https://docs.google.com/spreadsheets/d/1LRj5CEGCLAxf9zAjJ-ODxZok4H5e4o6P/edit?gid=1450316879"
+  }
+}

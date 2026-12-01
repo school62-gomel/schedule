@@ -1,0 +1,8057 @@
+{
+  "year": "2026/2027",
+  "period": {
+    "ru": "I полугодие 2026/2027 учебного года",
+    "be": "I паўгоддзе 2026/2027 навучальнага года"
+  },
+  "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+  ],
+  "classes": [
+    {
+      "id": "1А",
+      "grade": 1,
+      "letter": "А",
+      "shift": 1
+    },
+    {
+      "id": "1Б",
+      "grade": 1,
+      "letter": "Б",
+      "shift": 1
+    },
+    {
+      "id": "2А",
+      "grade": 2,
+      "letter": "А",
+      "shift": 1
+    },
+    {
+      "id": "2Б",
+      "grade": 2,
+      "letter": "Б",
+      "shift": 1
+    },
+    {
+      "id": "3А",
+      "grade": 3,
+      "letter": "А",
+      "shift": 1
+    },
+    {
+      "id": "3Б",
+      "grade": 3,
+      "letter": "Б",
+      "shift": 1
+    },
+    {
+      "id": "4А",
+      "grade": 4,
+      "letter": "А",
+      "shift": 1
+    },
+    {
+      "id": "4Б",
+      "grade": 4,
+      "letter": "Б",
+      "shift": 1
+    },
+    {
+      "id": "4В",
+      "grade": 4,
+      "letter": "В",
+      "shift": 1
+    },
+    {
+      "id": "5А",
+      "grade": 5,
+      "letter": "А",
+      "shift": 1
+    },
+    {
+      "id": "5Б",
+      "grade": 5,
+      "letter": "Б",
+      "shift": 1
+    },
+    {
+      "id": "5В",
+      "grade": 5,
+      "letter": "В",
+      "shift": 1
+    },
+    {
+      "id": "6А",
+      "grade": 6,
+      "letter": "А",
+      "shift": 2
+    },
+    {
+      "id": "6Б",
+      "grade": 6,
+      "letter": "Б",
+      "shift": 2
+    },
+    {
+      "id": "6В",
+      "grade": 6,
+      "letter": "В",
+      "shift": 2
+    },
+    {
+      "id": "7А",
+      "grade": 7,
+      "letter": "А",
+      "shift": 2
+    },
+    {
+      "id": "7Б",
+      "grade": 7,
+      "letter": "Б",
+      "shift": 2
+    },
+    {
+      "id": "8А",
+      "grade": 8,
+      "letter": "А",
+      "shift": 1
+    },
+    {
+      "id": "8Б",
+      "grade": 8,
+      "letter": "Б",
+      "shift": 1
+    },
+    {
+      "id": "8В",
+      "grade": 8,
+      "letter": "В",
+      "shift": 1
+    },
+    {
+      "id": "9А",
+      "grade": 9,
+      "letter": "А",
+      "shift": 1
+    },
+    {
+      "id": "9Б",
+      "grade": 9,
+      "letter": "Б",
+      "shift": 1
+    },
+    {
+      "id": "10А",
+      "grade": 10,
+      "letter": "А",
+      "shift": 1
+    },
+    {
+      "id": "11А",
+      "grade": 11,
+      "letter": "А",
+      "shift": 1
+    }
+  ],
+  "lessons": {
+    "1А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "literacy-read",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "literacy-write",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "music",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "literacy-read",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "literacy-write",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "literacy-read",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "literacy-write",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "1Б": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "literacy-read",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "literacy-write",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "music",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "literacy-read",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "literacy-write",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "literacy-read",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "literacy-write",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "2А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "music",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "2Б": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "music",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "3А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "music",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "3Б": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "music",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "4А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "music",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "4Б": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "music",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "4В": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "music",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "art",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "5А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-3",
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-4",
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-2",
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "5Б": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "5В": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-3",
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "world",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-6",
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-10"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "obzh",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-2",
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "6А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-4",
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "3-3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "6Б": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "6В": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "it",
+              "group": "1",
+              "rooms": [
+                "3-5"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "it",
+              "group": "2",
+              "rooms": [
+                "3-5"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "7А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-4",
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-3",
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "7Б": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "8А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "8Б": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ]
+    },
+    "8В": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "9А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "social",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-7",
+                "2-8"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "9Б": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "social",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": null,
+              "rooms": [
+                "1-1",
+                "2-10"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-4",
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": null,
+              "rooms": [
+                "2-8"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "hist-world",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-8",
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "hist-by",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-4",
+                "2-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "chem",
+              "group": null,
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "art-mhk",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "10А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "drawing",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "hist-integrated",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "п",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "п",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": "п",
+              "rooms": [
+                "2-8"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "б",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": "п",
+              "rooms": [
+                "2-8"
+              ]
+            },
+            {
+              "key": "bio",
+              "group": "б",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "3-7",
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": "п",
+              "rooms": [
+                "2-8"
+              ]
+            },
+            {
+              "key": "bio",
+              "group": "б",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": "п",
+              "rooms": [
+                "2-8"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "б",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "п",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "п",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "social",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "hist-integrated",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "11А": {
+      "mon": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "social",
+              "group": null,
+              "rooms": [
+                "3-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "hist-integrated",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "it",
+              "group": null,
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "geo",
+              "group": null,
+              "rooms": [
+                "3-4"
+              ]
+            }
+          ]
+        }
+      ],
+      "tue": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": "п",
+              "rooms": [
+                "2-8"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "б",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": "п",
+              "rooms": [
+                "2-8"
+              ]
+            },
+            {
+              "key": "bio",
+              "group": "б",
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "п",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "п",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            }
+          ]
+        }
+      ],
+      "wed": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "astro",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "foreign",
+              "group": null,
+              "rooms": [
+                "2-7",
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "hist-integrated",
+              "group": null,
+              "rooms": [
+                "3-7"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "thu": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": "п",
+              "rooms": [
+                "2-8"
+              ]
+            },
+            {
+              "key": "bio",
+              "group": "б",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "bio",
+              "group": "п",
+              "rooms": [
+                "2-8"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "б",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "ru-lang",
+              "group": null,
+              "rooms": [
+                "2-3"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "ru-lit",
+              "group": null,
+              "rooms": [
+                "2-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "pe",
+              "group": null,
+              "rooms": []
+            }
+          ]
+        }
+      ],
+      "fri": [
+        {
+          "n": 1,
+          "subjects": [
+            {
+              "key": "be-lang",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "subjects": [
+            {
+              "key": "be-lit",
+              "group": null,
+              "rooms": [
+                "2-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "subjects": [
+            {
+              "key": "math",
+              "group": null,
+              "rooms": [
+                "3-1"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "subjects": [
+            {
+              "key": "phys",
+              "group": null,
+              "rooms": [
+                "3-6"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "п",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            },
+            {
+              "key": "chem",
+              "group": "п",
+              "rooms": [
+                "3-2"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "subjects": [
+            {
+              "key": "tech",
+              "group": "б",
+              "rooms": [
+                "3-5"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
